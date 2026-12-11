@@ -1,0 +1,81 @@
+# Your rules and goals. Every plan is generated from this file;
+# changing a value changes tomorrow's plan.
+
+user:
+  timezone: America/Chicago    # TO SET: your timezone
+  morning_time: "07:00"        # TO SET: morning plan time (24h)
+  evening_time: "20:00"        # TO SET: evening check-in time (used from week 2)
+
+goals:
+  - Build strength
+  - Be healthier
+
+# The weekly training program lives in workouts.yaml.
+training:
+  location: full gym
+
+diet:
+  rules: [vegetarian, no eggs]
+  protein_floor_g: 130
+  calorie_target: 1700         # plans stay within 10% of this
+
+# Daily checklist with a day count.
+#   preset: 75_soft   one session a day; a missed day does not restart the count
+#   preset: 75_hard   the strict version; any missed item sends the count back to day 1
+# Optional overrides: name, days, reset_on_miss: true/false, and your own list:
+#   items: ["Move 45 min", "Read 10 pages"]
+challenge:
+  preset: 75_soft
+  enabled: true
+  start_date: 2027-01-18
+  items:
+    - "Move 45 min (workout or walk)"
+    - Eat well, follow the diet
+    - Drink 3 x 40 oz water
+    - Read 10 pages
+    - Progress photo
+
+# Recurring tasks. Edit this list and push; the next deploy loads it.
+# Remove a line to retire a task (its history is kept).
+#
+# repeat types:
+#   daily
+#   weekly        weekdays: [mon, thu]   (or weekday: fri)
+#   monthly       day: 1..31 (clamped to the month's last day)
+#   yearly        month: 1..12, day: 1..31
+#   every_n_days  n: 2.., anchor: YYYY-MM-DD (a date it is due on)
+#
+# Optional on any task:
+#   time: "07:30"   shown next to the task and used to order the day; omit for all day
+#   pause_during_challenge: true   hidden while the challenge runs, because a
+#                                  checklist item covers it
+routines:
+  # Daily
+  - title: Read 3+ pages
+    repeat: { type: daily }
+    pause_during_challenge: true
+  - title: Drink 3 x 40 oz water
+    repeat: { type: daily }
+    pause_during_challenge: true
+  - title: Walk 30 min
+    repeat: { type: daily }
+  # Part of the bedtime routine: off the phone; reading or a word search counts.
+  - title: Wind down 30 min (no phone)
+    repeat: { type: daily }
+
+  # The day's session is in workouts.yaml.
+  - title: Workout
+    repeat: { type: daily }
+    pause_during_challenge: true
+
+  # Weekly
+  - title: Clean room
+    repeat: { type: weekly, weekday: fri }
+  - title: Meal prep (5 breakfasts, 5 lunches)
+    repeat: { type: weekly, weekday: sun }
+  - title: Weekly review and planning
+    repeat: { type: weekly, weekday: sun }
+
+  # Every two weeks
+  - title: Review budget
+    repeat: { type: every_n_days, n: 14, anchor: 2026-01-02 }   # anchor: a date it is due on

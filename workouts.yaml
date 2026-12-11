@@ -1,0 +1,66 @@
+# Your weekly training program. Edit a line and push; tomorrow's plan uses it.
+# One entry per weekday (sun mon tue wed thu fri sat). Leave a day out for no workout.
+# Each exercise is plain text, shown exactly as written.
+
+# Set paused to true to stop workouts showing (for example while recovering);
+# the plan then shows the note instead. Set it back to false to resume.
+paused: false
+pause_note: recovering
+
+# Lift progression: log weight and reps on the plan page. When you reach the top of
+# an exercise's rep range, the next session suggests adding `increase`. After a gap
+# longer than long_break_days it suggests starting lighter instead.
+progression:
+  unit: lb
+  increase: 5
+  long_break_days: 21
+
+targets:
+  - 8,000+ steps daily
+  - 100+ g protein
+
+week:
+  mon:
+    name: Upper body A
+    exercises:
+      - Warm-up
+      - Bench press 3x8-12
+      - Barbell row 3x8-12
+      - Overhead press 3x8-10
+      - Lat pulldown 3x10-12
+      - Biceps curl 3xAMRAP (light weight)
+  tue:
+    name: Lower body A
+    exercises:
+      - Warm-up
+      - Squat 4x6-10
+      - Romanian deadlift 3x8-10
+      - Leg press 3x10-12
+      - Calf raises 3x15
+  wed:
+    name: Cardio and core
+    exercises:
+      - Cardio 30 min
+      - Plank 3 rounds
+      - 30 crunches
+  thu:
+    name: Upper body B
+    exercises:
+      - Warm-up
+      - Incline dumbbell press 3x8-12
+      - Seated cable row 3x10-12
+      - Lateral raises 3x12-15
+      - Triceps pushdown 3x10-12
+  fri:
+    name: Lower body B
+    exercises:
+      - Warm-up
+      - Deadlift 3x5
+      - Walking lunges 3x10 each
+      - Leg curl 3x10-12
+      - Leg extensions 3x12
+  sat:
+    name: Walk and mobility
+    exercises:
+      - 30-min walk
+      - Stretching 10 min

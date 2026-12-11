@@ -1,0 +1,192 @@
+# Your meal library. The meal planner only ever picks from this list.
+# Add, remove or edit meals here and push; the next morning's plan uses the change.
+#
+# MACROS ARE ESTIMATES from typical ingredient values. Before relying on the totals,
+# check each one against your own portions and package labels, or USDA FoodData Central.
+#
+# Fields:
+#   slot      breakfast | lunch | dinner | snack
+#   protein_g, calories   per serving as described
+#   contains  ingredient groups, used to enforce diet rules (meat, fish, egg, dairy, soy,
+#             gluten, nuts). "vegetarian" forbids meat and fish; "no eggs" forbids egg.
+
+meals:
+  # Breakfast
+  - name: Greek yogurt bowl (1.5 cups nonfat yogurt, berries, hemp seeds)
+    slot: breakfast
+    protein_g: 41
+    calories: 370
+    contains: [dairy]
+  - name: Protein overnight oats (oats, whey, soy milk, chia)
+    slot: breakfast
+    protein_g: 38
+    calories: 430
+    contains: [dairy, soy, gluten]
+  - name: Tofu scramble (200 g firm tofu, vegetables, 1 toast)
+    slot: breakfast
+    protein_g: 34
+    calories: 400
+    contains: [soy, gluten]
+  - name: Cottage cheese bowl (1.5 cups, fruit, almonds)
+    slot: breakfast
+    protein_g: 42
+    calories: 430
+    contains: [dairy, nuts]
+  - name: Protein smoothie (1.5 scoops whey, soy milk, banana, peanut butter)
+    slot: breakfast
+    protein_g: 48
+    calories: 480
+    contains: [dairy, soy, nuts]
+  - name: Besan chilla (2) with paneer filling
+    slot: breakfast
+    protein_g: 24
+    calories: 400
+    contains: [dairy]
+  - name: Cottage cheese toast (1 cup cottage cheese, 2 slices whole-grain bread)
+    slot: breakfast
+    protein_g: 34
+    calories: 380
+    contains: [dairy, gluten]
+  - name: Tofu, veggie and rice bowl (200 g tofu, 1/2 cup rice)
+    slot: breakfast
+    protein_g: 32
+    calories: 420
+    contains: [soy]
+  # Made with JUST Egg, the plant-based egg substitute. No real egg.
+  - name: Plant-based egg and cheese omelet sandwich (JUST Egg)
+    slot: breakfast
+    protein_g: 23
+    calories: 400
+    contains: [dairy, gluten]
+
+  # Lunch
+  - name: Paneer tikka bowl (150 g paneer, rice, vegetables)
+    slot: lunch
+    protein_g: 33
+    calories: 620
+    contains: [dairy]
+  - name: Lentil dal with quinoa and yogurt raita
+    slot: lunch
+    protein_g: 46
+    calories: 630
+    contains: [dairy]
+  - name: Tofu and edamame stir-fry with rice
+    slot: lunch
+    protein_g: 42
+    calories: 600
+    contains: [soy]
+  - name: Tempeh grain bowl (150 g tempeh, quinoa, vegetables)
+    slot: lunch
+    protein_g: 39
+    calories: 580
+    contains: [soy]
+  - name: Chickpea and paneer salad wrap
+    slot: lunch
+    protein_g: 33
+    calories: 620
+    contains: [dairy, gluten]
+  - name: Rajma bowl with rice and yogurt
+    slot: lunch
+    protein_g: 42
+    calories: 590
+    contains: [dairy]
+  - name: Tofu sandwich (150 g baked tofu, whole-grain bread, vegetables)
+    slot: lunch
+    protein_g: 30
+    calories: 450
+    contains: [soy, gluten]
+  - name: Three-bean chili (2 cups) with Greek yogurt
+    slot: lunch
+    protein_g: 30
+    calories: 480
+    contains: [dairy]
+  - name: Refried bean and cheese burrito
+    slot: lunch
+    protein_g: 26
+    calories: 520
+    contains: [dairy, gluten]
+
+  # Dinner
+  - name: Seitan fajita bowl with black beans
+    slot: dinner
+    protein_g: 48
+    calories: 520
+    contains: [gluten]
+  - name: Palak paneer with 2 roti
+    slot: dinner
+    protein_g: 38
+    calories: 680
+    contains: [dairy, gluten]
+  - name: Soya chunk curry with rice
+    slot: dinner
+    protein_g: 33
+    calories: 490
+    contains: [soy]
+  - name: Tofu vegetable curry with dal and rice
+    slot: dinner
+    protein_g: 41
+    calories: 560
+    contains: [soy]
+  - name: Lentil pasta with marinara and cottage cheese
+    slot: dinner
+    protein_g: 36
+    calories: 470
+    contains: [dairy]
+  - name: Tempeh tacos (3) with black beans
+    slot: dinner
+    protein_g: 35
+    calories: 560
+    contains: [soy]
+  - name: Black bean and cheese enchiladas (2)
+    slot: dinner
+    protein_g: 29
+    calories: 550
+    contains: [dairy]
+  - name: Loaded bean nachos (refried beans, cheese, Greek yogurt, salsa)
+    slot: dinner
+    protein_g: 29
+    calories: 580
+    contains: [dairy]
+  # Filling made without the usual egg binder.
+  - name: Stuffed shells (5, ricotta and cottage cheese, marinara)
+    slot: dinner
+    protein_g: 44
+    calories: 660
+    contains: [dairy, gluten]
+  - name: Protein pasta with marinara and soy crumbles
+    slot: dinner
+    protein_g: 43
+    calories: 540
+    contains: [soy, dairy, gluten]
+
+  # Snacks
+  - name: Whey protein shake (1 scoop)
+    slot: snack
+    protein_g: 24
+    calories: 120
+    contains: [dairy]
+  - name: Greek yogurt cup (3/4 cup nonfat)
+    slot: snack
+    protein_g: 17
+    calories: 100
+    contains: [dairy]
+  - name: Dry-roasted edamame (30 g)
+    slot: snack
+    protein_g: 13
+    calories: 130
+    contains: [soy]
+  - name: Cottage cheese with fruit (1 cup)
+    slot: snack
+    protein_g: 26
+    calories: 220
+    contains: [dairy]
+  - name: Protein bar (20 g protein)
+    slot: snack
+    protein_g: 20
+    calories: 200
+    contains: [dairy, nuts]
+  - name: Roasted chana (60 g)
+    slot: snack
+    protein_g: 12
+    calories: 220
+    contains: []
